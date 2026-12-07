@@ -20,5 +20,5 @@ An interactive dashboard analyzing revenue trends, regional performance, product
 
 An interactive Excel dashboard analyzing sales performance, monthly trends, product categories, payment methods, and state-wise sales.
 
-**Repository:** 
+**Repository:** https://github.com/Hazra-Shaikh/Amazon-Sales-Dashboard
 
