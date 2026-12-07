@@ -16,4 +16,9 @@ An interactive dashboard analyzing revenue trends, regional performance, product
 
 **Repository:** https://github.com/Hazra-Shaikh/Sales-Performance-Dashboard
 
+### 2. Amazon Sales Dashboard
+
+An interactive Excel dashboard analyzing sales performance, monthly trends, product categories, payment methods, and state-wise sales.
+
+**Repository:** 
 
